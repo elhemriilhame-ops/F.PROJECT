@@ -1,0 +1,66 @@
+Project Specification – Movie Explorer
+1. Overview
+
+This project is an interactive web application that allows users to explore a collection of movies displayed as visually appealing cards.
+
+2. Core Features
+
+Grid display of movie cards
+
+Detailed information for each movie (title, year, genre, rating, synopsis)
+
+Modern, fully responsive interface
+
+Search bar + genre-based filtering
+
+Attractive UI including movie posters
+
+3. Technologies Used
+
+HTML5 for the structure
+
+CSS3 with Flexbox/Grid for responsive layout
+
+Vanilla JavaScript for interactivity
+
+Static movie API data (demo version)
+
+4. Data Structure
+
+Each movie contains:
+
+Title
+
+Release year
+
+Genre(s)
+
+Rating
+
+Short synopsis
+
+Poster/image
+
+Director
+
+5. User Interface
+
+The interface includes:
+
+A header with the main title and a search bar
+
+A filter section for sorting movies by genre
+
+A responsive grid of movie cards
+
+A modal or detailed section showing full movie info
+
+6. Technical Objectives
+
+Clean and modular code
+
+Optimized performance
+
+Respect for accessibility standards
+
+Compatibility with all modern browsers
